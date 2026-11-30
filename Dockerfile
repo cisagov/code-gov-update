@@ -28,7 +28,7 @@ ENV PYTHON_SETUPTOOLS_VERSION=84.0.0
 # image's Python virtual environment.
 RUN apk --no-cache add \
   gcc=15.2.0-r5 \
-  libffi-dev=3.5.2-r1 \
+  libffi-dev=3.8.2-r0 \
   musl-dev=1.2.6-r3 \
   # This package is being installed because we want to avoid building
   # wheels on some of the hardware platforms we support.  Note that we
