@@ -34,20 +34,20 @@
         },
         "boto3": {
             "hashes": [
-                "sha256:7459cd7a476eef9a5a8044f5cd6b2dfa47cef0fcb74aefa951e154c5102b1199",
-                "sha256:9f1cf241303edb523af912ebdc001e0563301d9ba8eef076d25fe9a8bfb6efaf"
+                "sha256:232b51762ec4dc19e3d309f06494b5107101fd487aac9a976f7dfab2a2277304",
+                "sha256:f5a718e7a500dbbaa4a229d64f60f3251f66b1d7923eafc7943ac35ffd156797"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==1.44.12"
+            "version": "==1.44.18"
         },
         "botocore": {
             "hashes": [
-                "sha256:5806bb66bf167fa3172f4ddf78b088db9b22653702537b19969d02d2c3301ee5",
-                "sha256:d5df4cf868f2c4050999a0e6bc94e0a039017e719f4e27b2a8e87053856787b9"
+                "sha256:300bc45095e810c5d915cefacdd6ea9ef786fe566aa4e221bf0449b4e0e95076",
+                "sha256:c78f0a2346b4700d77702530d04c1fed525ef0bb9723218eb8a7cfeae07b6b28"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==1.44.12"
+            "version": "==1.44.18"
         },
         "certifi": {
             "hashes": [
@@ -498,11 +498,11 @@
         },
         "python-gitlab": {
             "hashes": [
-                "sha256:34fee7e5576cf01982c4bfa98f94d50e24733edb66beba3cb8ef286287723019",
-                "sha256:d1602164fb58ab280ceef460faf015cec6e7d83bb2d9cbae44ba448adb5568ef"
+                "sha256:175cd7f2f2eb65fa40e2a1f8bf2d72a8bd262b0c384242ad9971eb2d114e0daf",
+                "sha256:e494d3b727cf6ca4a398e65b7122b867c769bbd2d0a2ae5dcbe3331511c58c82"
             ],
-            "markers": "python_full_version >= '3.10.0'",
-            "version": "==8.6.0"
+            "markers": "python_full_version >= '3.11.0'",
+            "version": "==9.0.1"
         },
         "pytz": {
             "hashes": [
