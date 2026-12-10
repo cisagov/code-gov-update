@@ -27,15 +27,15 @@ ENV PYTHON_SETUPTOOLS_VERSION=84.2.1
 # Install the system package dependencies necessary to set up the
 # image's Python virtual environment.
 RUN apk --no-cache add \
-  gcc=15.2.0-r5 \
-  libffi-dev=3.8.2-r0 \
-  musl-dev=1.2.6-r3 \
+  gcc=15.2.0-r9 \
+  libffi-dev=3.8.3-r0 \
+  musl-dev=1.2.6-r7 \
   # This package is being installed because we want to avoid building
   # wheels on some of the hardware platforms we support.  Note that we
   # must install it both here and in the build stage for this to work.
-  py3-cryptography=47.0.0-r0 \
-  python3-dev=3.14.10-r2 \
-  python3=3.14.10-r2
+  py3-cryptography=50.0.0-r0 \
+  python3-dev=3.14.11-r0 \
+  python3=3.14.11-r0
 
 ###
 # Create a Python virtual environment (venv) for setup (due to PEP 668), install the
@@ -101,9 +101,9 @@ ENV VIRTUAL_ENV="${CISA_HOME}/.venv"
 # Install the dependencies needed by the llnl-scraper Python package to
 # estimate labor hours for code.
 RUN apk --no-cache add \
-  cloc=2.08-r0 \
-  git=2.54.1-r0 \
-  py3-cryptography=47.0.0-r0
+  cloc=2.12-r0 \
+  git=2.56.1-r0 \
+  py3-cryptography=50.0.0-r0
 
 ###
 # Create unprivileged user
