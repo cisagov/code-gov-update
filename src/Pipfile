@@ -9,7 +9,7 @@ boto3 = ">=1.13.25"
 # We need to use the system package version of this package. This matches the version
 # available for Alpine Linux 3.24. We must also ignore dependabot updates for this
 # dependency as long as we are using the system package.
-cryptography = "47.0.0"
+cryptography = "50.0.0"
 docopt = ">=0.6.2"
 # 0.15.0 is the minimum version compatible with newer versions of cloc.
 #
